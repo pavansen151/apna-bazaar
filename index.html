@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Online Grocery in Baran – Apna Bazaar (अपना बाजार) · DEMO</title>
+  <meta name="description" content="Apna Bazaar – Baran&#39;s online grocery store. Atta, dal, oil, masale and household essentials with free delivery within 5–6 km. Client presentation DEMO.">
+  <meta name="theme-color" content="#0B7A3E">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="./img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body data-page="index">
+
+<div class="topstrip"><b data-i18n="demo">DEMO</b> · <span data-i18n="demo_strip">Client presentation DEMO · Free delivery within 5–6 km · UPI &amp; COD</span></div>
+<header class="site-header">
+  <div class="container hdr">
+    <a class="logo" href="./index.html" aria-label="Apna Bazaar home"><svg viewBox="0 0 196 48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Apna Bazaar – अपना बाजार"><rect x="0" y="2" width="44" height="44" rx="13" fill="#0B7A3E"/><path d="M14 20c0-8.5 16-8.5 16 0" fill="none" stroke="#FFB366" stroke-width="3.2" stroke-linecap="round"/><path d="M7.5 19.5h29l-3.4 15.6a3.2 3.2 0 0 1-3.1 2.5H14a3.2 3.2 0 0 1-3.1-2.5z" fill="#fff"/><path d="M16 24.5v9M22 24.5v9M28 24.5v9" stroke="#0B7A3E" stroke-width="2.4" stroke-linecap="round"/><circle cx="37.5" cy="9.5" r="4.5" fill="#FF7A00"/><text x="53" y="25" font-family="Poppins, sans-serif" font-weight="800" font-size="20.5" letter-spacing="-0.6" fill="#0B7A3E">apna<tspan fill="#FF7A00">bazaar</tspan></text><text x="54" y="43" font-family="Mukta, 'Noto Sans Devanagari', sans-serif" font-weight="700" font-size="14" fill="#4E6157">अपना बाजार</text></svg>
+</a>
+    <div class="loc" title="Delivery area">
+      <span class="loc-ic"><i data-lucide="map-pin"></i></span>
+      <div><small data-i18n="delivering_to">Delivering to</small> <b data-i18n="location_line">Baran, Rajasthan · 5–6 km radius</b></div>
+    </div>
+    <form class="search-form" action="./search.html" method="get" role="search" autocomplete="off">
+      <div class="sf-box">
+        <i data-lucide="search" class="sf-ic"></i>
+        <input type="search" name="q" data-i18n-ph="search_ph" placeholder="Search for atta, dal, oil, masala…" aria-label="Search products">
+        <button class="sf-btn" type="submit"><i data-lucide="arrow-right"></i><span data-i18n="search">Search</span></button>
+      </div>
+      <div class="suggest"></div>
+    </form>
+    <div class="hdr-actions">
+      <button class="lang-btn" data-toggle-lang aria-label="Switch language / भाषा बदलें"><i data-lucide="languages"></i><span data-lang-label>हिं</span></button>
+      <a class="hdr-act hide-m" href="./wishlist.html"><i data-lucide="heart"></i><span data-i18n="wishlist">Wishlist</span><span class="count-badge hide" data-wish-count>0</span></a>
+      <a class="hdr-act hide-m" href="./account.html"><i data-lucide="circle-user-round"></i><span data-user-name>Login</span></a>
+      <button class="cart-btn" data-open-cart><i data-lucide="shopping-cart"></i><span data-cart-total>Cart</span><span class="count-badge hide" data-cart-count>0</span></button>
+    </div>
+  </div>
+  <nav class="cat-nav" id="catNav" aria-label="Categories"></nav>
+</header>
+
+<main class="container">
+<section class="hero" aria-label="Offers">
+  <div class="hero-track" id="heroTrack">
+    <div class="slide s1">
+      <img src="./img/banner_fresh.webp" alt="Basket of Indian kitchen staples" fetchpriority="high">
+      <div class="s-txt"><span class="kicker"><i data-lucide="sparkles"></i>Apna Bazaar</span><h2 data-i18n="hero1_t">Monthly ration, delivered fresh</h2><p data-i18n="hero1_s">Atta, dal, oil &amp; masale from brands you trust – at your doorstep in Baran.</p><a class="btn btn-primary" href="./categories.html"><span data-i18n="shop_now">Shop Now</span><i data-lucide="arrow-right"></i></a></div>
+    </div>
+    <div class="slide s2">
+      <img src="./img/banner_delivery.webp" alt="Delivery partner on a scooter" loading="lazy">
+      <div class="s-txt"><span class="kicker"><i data-lucide="bike"></i>5–6 km</span><h2 data-i18n="hero2_t">Free delivery within 5–6 km</h2><p data-i18n="hero2_s">Order by 8 PM, get it the same day. Pay by UPI or Cash on Delivery.</p><a class="btn btn-accent" href="./category.html?c=all"><span data-i18n="shop_now">Shop Now</span><i data-lucide="arrow-right"></i></a></div>
+    </div>
+    <div class="slide s3">
+      <img src="./img/banner_combo.webp" alt="Grocery combo bundle" loading="lazy">
+      <div class="s-txt"><span class="kicker"><i data-lucide="gift"></i>Combo</span><h2 data-i18n="hero3_t">Combo savings up to ₹196</h2><p data-i18n="hero3_s">Atta 10 kg + Oil 1 L + Sugar 5 kg at just ₹849.</p><a class="btn btn-accent" href="./product.html?id=combo-monthly-kitchen"><span data-i18n="shop_now">Shop Now</span><i data-lucide="arrow-right"></i></a></div>
+    </div>
+  </div>
+  <button class="hero-nav prev" id="heroPrev" aria-label="Previous"><i data-lucide="chevron-left"></i></button>
+  <button class="hero-nav next" id="heroNext" aria-label="Next"><i data-lucide="chevron-right"></i></button>
+  <div class="hero-dots" id="heroDots"></div>
+</section>
+
+<div class="usps">
+  <div class="usp"><span class="u-ic"><i data-lucide="bike"></i></span><div><b data-i18n="usp_free">Free delivery</b><small data-i18n="usp_free_s">within 5–6 km</small></div></div>
+  <div class="usp"><span class="u-ic"><i data-lucide="wallet"></i></span><div><b data-i18n="usp_pay">UPI &amp; COD</b><small data-i18n="usp_pay_s">pay your way</small></div></div>
+  <div class="usp"><span class="u-ic"><i data-lucide="shield-check"></i></span><div><b data-i18n="usp_fresh">Fresh stock</b><small data-i18n="usp_fresh_s">sealed &amp; checked</small></div></div>
+  <div class="usp"><span class="u-ic"><i data-lucide="store"></i></span><div><b data-i18n="usp_local">Local store</b><small data-i18n="usp_local_s">proudly Baran</small></div></div>
+</div>
+
+<section class="section">
+  <div class="sec-head"><h2><span class="h-ic "><i data-lucide="layout-grid"></i></span><span data-i18n="shop_by_category">Shop by Category</span></h2><a class="see" href="./categories.html"><span data-i18n="see_all">See all</span><i data-lucide="chevron-right"></i></a></div>
+  <div class="cat-tiles" id="homeCats"></div>
+</section>
+
+<section class="section">
+  <div class="sec-head"><h2><span class="h-ic o"><i data-lucide="flame"></i></span><span data-i18n="best_sellers">Best Sellers</span></h2><a class="see" href="./category.html?c=all"><span data-i18n="see_all">See all</span><i data-lucide="chevron-right"></i></a></div>
+  <div class="rail" id="bestRail"></div>
+</section>
+
+<section class="section deals-wrap">
+  <div class="sec-head"><h2><span class="h-ic o"><i data-lucide="zap"></i></span><span data-i18n="todays_deals">Today's Deals</span></h2><div class="timer"><span data-i18n="deals_end_in">Deals end in</span><span id="dealTimer"></span></div></div>
+  <div class="rail" id="dealRail"></div>
+</section>
+
+<section class="section">
+  <div class="sec-head"><h2><span class="h-ic "><i data-lucide="package"></i></span><span data-i18n="combo_offers">Combo Offers</span></h2><a class="see" href="./category.html?c=combos"><span data-i18n="see_all">See all</span><i data-lucide="chevron-right"></i></a></div>
+  <div class="rail combo" id="comboRail"></div>
+</section>
+
+<section class="section">
+  <div class="promo-strip">
+    <div class="ps-l"><span class="pi"><i data-lucide="clipboard-list"></i></span><div><h3 data-i18n="list_promo_t">Make your monthly list once</h3><p data-i18n="list_promo_s">Save your regular ration as a list and add it to cart in one tap every month.</p></div></div>
+    <a class="btn btn-accent" href="./lists.html"><i data-lucide="list-plus"></i><span data-i18n="create_list">Create a list</span></a>
+  </div>
+</section>
+
+<section class="section">
+  <div class="sec-head"><h2><span class="h-ic "><i data-lucide="sparkles"></i></span><span data-i18n="recommended">Recommended for You</span></h2></div>
+  <div class="rail" id="recoRail"></div>
+</section>
+
+<section class="section">
+  <div class="sec-head"><h2><span class="h-ic o"><i data-lucide="history"></i></span><span data-i18n="recently_viewed">Recently Viewed</span></h2></div>
+  <div class="rail" id="rvRail"></div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="ft-grid">
+      <div>
+        <a class="ft-logo" href="./index.html" aria-label="Apna Bazaar"><svg viewBox="0 0 196 48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Apna Bazaar – अपना बाजार"><rect x="0" y="2" width="44" height="44" rx="13" fill="#10A152"/><path d="M14 20c0-8.5 16-8.5 16 0" fill="none" stroke="#FFB366" stroke-width="3.2" stroke-linecap="round"/><path d="M7.5 19.5h29l-3.4 15.6a3.2 3.2 0 0 1-3.1 2.5H14a3.2 3.2 0 0 1-3.1-2.5z" fill="#fff"/><path d="M16 24.5v9M22 24.5v9M28 24.5v9" stroke="#10A152" stroke-width="2.4" stroke-linecap="round"/><circle cx="37.5" cy="9.5" r="4.5" fill="#FF7A00"/><text x="53" y="25" font-family="Poppins, sans-serif" font-weight="800" font-size="20.5" letter-spacing="-0.6" fill="#ffffff">apna<tspan fill="#FF7A00">bazaar</tspan></text><text x="54" y="43" font-family="Mukta, 'Noto Sans Devanagari', sans-serif" font-weight="700" font-size="14" fill="#BFE3CC">अपना बाजार</text></svg>
+</a>
+        <p data-i18n="footer_about">Apna Bazaar is Baran’s neighbourhood grocery store, now online. Monthly ration, daily needs and household essentials – delivered fast.</p>
+        <div class="ft-badges"><span><i data-lucide="bike"></i><span data-i18n="usp_free">Free delivery</span> 5–6 km</span><span><i data-lucide="smartphone"></i>UPI</span><span><i data-lucide="banknote"></i>COD</span></div>
+      </div>
+      <div>
+        <h4 data-i18n="quick_links">Quick links</h4>
+        <ul>
+          <li><a href="./categories.html" data-i18n="categories">Categories</a></li>
+          <li><a href="./category.html?c=combos" data-i18n="combo_offers">Combo Offers</a></li>
+          <li><a href="./lists.html" data-i18n="lists">Shopping Lists</a></li>
+          <li><a href="./coupons.html" data-i18n="coupons">Coupons</a></li>
+          <li><a href="./rewards.html" data-i18n="rewards">Rewards</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="help_links">Help</h4>
+        <ul>
+          <li><a href="./account.html" data-i18n="account">Account</a></li>
+          <li><a href="./orders.html" data-i18n="orders">My Orders</a></li>
+          <li><a href="./tracking.html" data-i18n="tracking">Track Order</a></li>
+          <li><a href="./wishlist.html" data-i18n="wishlist">Wishlist</a></li>
+          <li><a href="./contact.html" data-i18n="contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="visit_store">Visit our store</h4>
+        <ul class="ft-contact">
+          <li><i data-lucide="map-pin"></i><span>Apna Bazaar, Main Market, Baran, Rajasthan 325205 <em>(demo address)</em></span></li>
+          <li><i data-lucide="phone"></i><span>+91 XXXXX XXXXX</span></li>
+          <li><i data-lucide="message-circle"></i><span>WhatsApp: +91 XXXXX XXXXX</span></li>
+          <li><i data-lucide="clock"></i><span>7:00 AM – 10:00 PM</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-note">
+      <span><b data-i18n="free_delivery_note">Free delivery within 5–6 km · UPI &amp; COD</b></span>
+      <span data-i18n="footer_demo">This website is a client presentation DEMO. No real orders, payments or accounts.</span>
+      <span>© 2026 Apna Bazaar</span>
+    </div>
+  </div>
+</footer>
+
+<button class="cart-bar" id="cartBar" data-open-cart>
+  <span class="cb-l"><span class="cb-ic"><i data-lucide="shopping-basket"></i></span><span><small data-bar-count>0 items</small><b data-bar-total>₹0</b></span></span>
+  <span class="cb-r"><span data-i18n="view_cart">View cart</span><i data-lucide="chevron-right"></i></span>
+</button>
+
+<div class="drawer-backdrop" data-close-drawer></div>
+<aside class="drawer" aria-label="Cart">
+  <div class="drawer-head">
+    <h3><i data-lucide="shopping-basket"></i><span data-i18n="my_cart">My Cart</span> <small id="drawerCount"></small></h3>
+    <button class="icon-btn" data-close-drawer data-i18n-aria="close" aria-label="Close"><i data-lucide="x"></i></button>
+  </div>
+  <div class="drawer-body" id="drawerBody"></div>
+  <div class="drawer-foot" id="drawerFoot"></div>
+</aside>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<nav class="bottom-nav" aria-label="Main">
+  <a href="./index.html" data-nav="home"><i data-lucide="house"></i><span data-i18n="home">Home</span></a>
+  <a href="./categories.html" data-nav="categories"><i data-lucide="layout-grid"></i><span data-i18n="categories">Categories</span></a>
+  <a href="./search.html" data-nav="search"><i data-lucide="search"></i><span data-i18n="search">Search</span></a>
+  <a href="./cart.html" data-nav="cart"><i data-lucide="shopping-cart"></i><span data-i18n="cart">Cart</span><span class="count-badge hide" data-cart-count>0</span></a>
+  <a href="./account.html" data-nav="account"><i data-lucide="circle-user-round"></i><span data-i18n="account">Account</span></a>
+</nav>
+
+<script src="./data/products.js"></script>
+<script src="./js/i18n.js"></script>
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script>window.lucide || document.write('<script src="./js/vendor/lucide.min.js"><\/script>');</script>
+<script src="./js/app.js"></script>
+<script src="./js/pages.js"></script>
+</body>
+</html>
+
